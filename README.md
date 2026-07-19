@@ -83,6 +83,3 @@ Esta herramienta ejecuta escaneos de red mediante Nmap y puede alterar la direcc
 **Ardx_Mx**
 GitHub: [ARDX-Art](https://github.com/ARDX-Art)
 
-## 📄 Licencia
-
-Especifica aquí la licencia de tu proyecto (MIT, GPLv3, etc.).
